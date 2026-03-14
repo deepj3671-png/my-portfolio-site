@@ -73,6 +73,7 @@ nav ul li a {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    background: transparent;
 }
 
 nav ul li a:hover {
